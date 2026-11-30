@@ -5,7 +5,7 @@ import { logoRatio, logoSize } from '@/lib/logos'
 import { getCV, getItems } from '@/lib/content'
 import SiteFooter from '@/components/layout/SiteFooter'
 import GooReveal from '@/components/home/GooReveal'
-import { ItemRow, LIST_PAGE, ListPageTitle, ListSection, ListText } from '@/components/list/ItemList'
+import { ItemRow, LIST_PAGE, ListPageTitle, ListSection, ListText, TextRow } from '@/components/list/ItemList'
 import PreviewList from '@/components/list/PreviewList'
 import { formatItemDuration, formatItemYear, getItemTimestamp } from '@/data/itemDates'
 import type { PortfolioItem } from '@/types'
@@ -13,7 +13,7 @@ import type { PortfolioItem } from '@/types'
 export const metadata: Metadata = pageMetadata({
   title: 'CV',
   description:
-    'CV of Gianni Mendonça Semedo, full stack developer in Rotterdam: experience at Louvels.dev, Outlier and Jem-id, certificates, and the brands he has been involved with.',
+    'CV of Gianni Mendonça Semedo, full stack developer in Rotterdam: experience at Louvels.dev, Outlier and Jem-id, education, certificates, and the brands he has been involved with.',
   path: '/cv',
 })
 
@@ -55,6 +55,14 @@ export default async function CVPage() {
               ))}
             </ul>
           </PreviewList>
+        </ListSection>
+
+        <ListSection title="Education" melt>
+          <ul>
+            {cv.education.map((entry) => (
+              <TextRow key={entry.title} {...entry} melt />
+            ))}
+          </ul>
         </ListSection>
 
         <ListSection title="Certificates" melt>

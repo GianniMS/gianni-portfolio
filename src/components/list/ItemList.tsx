@@ -82,6 +82,34 @@ export function ItemRow({
   )
 }
 
+// A row like ItemRow without a page to open: no link, no hover slide
+export function TextRow({
+  lead,
+  title,
+  organization,
+  note,
+  melt,
+}: {
+  lead: string
+  title: string
+  organization: string
+  note?: string
+  melt?: boolean
+}) {
+  return (
+    <li className="relative pt-3 pb-2 text-sm md:pt-[1.125rem] md:pb-3 md:text-xl md:leading-[1.5625rem]">
+      <Melt melt={melt} className="flex gap-4 md:gap-[6.25rem]">
+        <span className="w-28 shrink-0 text-foreground/50 md:w-48">{lead}</span>
+        <span>
+          {title} | {organization}
+        </span>
+        {note && <span className="ml-auto hidden shrink-0 text-foreground/50 sm:block">{note}</span>}
+      </Melt>
+      <span aria-hidden className={`absolute inset-x-0 bottom-0 h-px bg-foreground/15 ${melt ? LINE_FADE : ''}`} />
+    </li>
+  )
+}
+
 // Running text under a section heading, at the rows' size
 export function ListText({ paragraphs, melt }: { paragraphs: string[]; melt?: boolean }) {
   return (

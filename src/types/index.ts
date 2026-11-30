@@ -39,6 +39,8 @@ export type SocialLinks = {
 export type CVData = {
   name: string
   about: string[]
+  // lead is the short first-column label (degree type); note sits at the row's far end
+  education: { lead: string; title: string; organization: string; note?: string }[]
   // A logo (SVG or transparent PNG in public/images/brands) replaces the name; it is shown in black
   involvedWith: { name: string; logo?: string }[]
   cvPdfPath: string
