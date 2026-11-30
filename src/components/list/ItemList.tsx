@@ -82,7 +82,7 @@ export function ItemRow({
   )
 }
 
-// A row like ItemRow without a page to open: no link, no hover slide
+// A row like ItemRow without a page to open
 export function TextRow({
   lead,
   title,
@@ -97,10 +97,10 @@ export function TextRow({
   melt?: boolean
 }) {
   return (
-    <li className="relative pt-3 pb-2 text-sm md:pt-[1.125rem] md:pb-3 md:text-xl md:leading-[1.5625rem]">
+    <li data-preview="noise" className="group relative pt-3 pb-2 text-sm md:pt-[1.125rem] md:pb-3 md:text-xl md:leading-[1.5625rem]">
       <Melt melt={melt} className="flex gap-4 md:gap-[6.25rem]">
         <span className="w-28 shrink-0 text-foreground/50 md:w-48">{lead}</span>
-        <span>
+        <span className="transition-transform duration-500 ease-[cubic-bezier(0.2,0.65,0.3,1)] group-hover:translate-x-2">
           {title} | {organization}
         </span>
         {note && <span className="ml-auto hidden shrink-0 text-foreground/50 sm:block">{note}</span>}

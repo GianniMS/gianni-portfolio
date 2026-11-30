@@ -58,11 +58,13 @@ export default async function CVPage() {
         </ListSection>
 
         <ListSection title="Education" melt>
-          <ul>
-            {cv.education.map((entry) => (
-              <TextRow key={entry.title} {...entry} melt />
-            ))}
-          </ul>
+          <PreviewList>
+            <ul>
+              {cv.education.map((entry) => (
+                <TextRow key={entry.title} {...entry} melt />
+              ))}
+            </ul>
+          </PreviewList>
         </ListSection>
 
         <ListSection title="Certificates" melt>
