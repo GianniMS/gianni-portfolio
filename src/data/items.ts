@@ -388,8 +388,8 @@ export const items: PortfolioItem[] = [
     link: 'internal',
     repo: 'https://github.com/GianniMS/local-environment-observer',
     screens: [
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/leo-desktop-1.webp' },
+      { device: 'macbook', src: '/images/screens/leo-desktop-2.webp' },
     ],
     story: {
       challenge:
