@@ -430,8 +430,8 @@ export const items: PortfolioItem[] = [
     link: 'internal',
     repo: 'https://github.com/GianniMS/summit',
     screens: [
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/summit-desktop-1.webp' },
+      { device: 'macbook', src: '/images/screens/summit-desktop-2.webp' },
     ],
     story: {
       challenge:
