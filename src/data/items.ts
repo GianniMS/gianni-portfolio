@@ -471,8 +471,8 @@ export const items: PortfolioItem[] = [
     link: 'internal',
     repo: 'https://github.com/GianniMS/whats-left',
     screens: [
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
-      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/whatsleft-desktop-1.webp' },
+      { device: 'macbook', src: '/images/screens/whatsleft-desktop-2.webp' },
     ],
     story: {
       challenge:
