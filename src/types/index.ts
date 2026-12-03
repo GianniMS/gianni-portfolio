@@ -5,7 +5,7 @@ export type DateInfo =
 export type PortfolioItem = {
   id: string
   title: string
-  category: 'project' | 'experience' | 'certificate' | 'press' | 'award'
+  category: 'project' | 'open-source' | 'experience' | 'certificate' | 'press' | 'award'
   isPrivate?: boolean
   organization?: string
   // Shown beside a project in the Work list (platform, kind of work); search matches on them too
@@ -21,6 +21,8 @@ export type PortfolioItem = {
       skills: string[]
       // Clicking through opens this site instead of the detail page, which is then not built
       linkOut?: string
+      // An open source project's repository, linked from its detail page
+      repo?: string
       // The detail page's three columns; without them it falls back to the description paragraphs
       story?: { challenge: string; approach: string; result: string }
       // Screenshots for the project page's two device renders (public/images/screens), in order, each

@@ -367,4 +367,127 @@ export const items: PortfolioItem[] = [
     dateType: 'single',
     date: '2026-01-01',
   },
+  {
+    id: 'leo',
+    title: 'LEO',
+    category: 'open-source',
+    tags: ['macOS', 'Security'],
+    keywords: [
+      'local environment observer',
+      'open source',
+      'github',
+      'mac',
+      'desktop app',
+      'security',
+      'firewall',
+      'network',
+      'bluetooth',
+      'encryption',
+      'honeypot',
+    ],
+    link: 'internal',
+    repo: 'https://github.com/GianniMS/local-environment-observer',
+    screens: [
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+    ],
+    story: {
+      challenge:
+        'A MacBook goes everywhere: cafés, trains, shared offices. You rarely know which devices are on the network with you, what is near you over Bluetooth, or whether anyone is poking at your laptop.',
+      approach:
+        'A Mac app in Python, with pywebview for the window, Scapy for the network and Bleak for Bluetooth. A small root sensor reads the network traffic, and the interface is plain HTML, CSS and JavaScript.',
+      result:
+        'LEO, the Local Environment Observer: a radar of the devices around you, scan detection, honeypots that catch snoopers, a firewall and an AES-256 encrypted vault. It only observes and defends, and everything stays on your Mac. Open source under the MIT license.',
+    },
+    slug: 'leo',
+    description: [
+      'LEO (Local Environment Observer) is a Mac app that watches the space your MacBook is in: which devices are on your network, which Bluetooth devices are near you, and whether anyone is poking at your laptop. It also gives you a firewall, decoys that catch snoopers, and an encrypted vault for your files.',
+    ],
+    skills: ['Python', 'pywebview', 'Scapy', 'Bleak', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
+    dateType: 'single',
+    date: '2026-12-03',
+  },
+  {
+    id: 'summit',
+    title: 'Summit',
+    category: 'open-source',
+    tags: ['macOS', 'Finance'],
+    keywords: [
+      'open source',
+      'github',
+      'mac',
+      'desktop app',
+      'native',
+      'finance',
+      'money',
+      'budget',
+      'tax',
+      'box 3',
+      'freelancer',
+      'mcp',
+      'claude',
+    ],
+    link: 'internal',
+    repo: 'https://github.com/GianniMS/summit',
+    screens: [
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+    ],
+    story: {
+      challenge:
+        'Income, fixed costs, subscriptions, savings and investments are spread over banks and apps. None of them know the Dutch rules: box 3, the deposit guarantee, or what a freelancer has to set aside for VAT and income tax.',
+      approach:
+        'A native Mac app in Swift and SwiftUI, with GRDB for SQLite and no other dependencies. An optional research step uses Claude Code to check official sources and update the built-in knowledge base, and an MCP server opens that knowledge base to your own Claude chats.',
+      result:
+        'The full picture of your money in one place: what comes in, what goes out and what is left, with savings goals, portfolio, net worth and a business view for an eenmanszaak. No account, no server, no bank connection. Open source under the MIT license.',
+    },
+    slug: 'summit',
+    description: [
+      'Summit is a Mac app that shows the full picture of your money: income, fixed costs, subscriptions, savings goals, portfolio and net worth. It is built for people in the Netherlands, so it knows about box 3, the deposit guarantee, and what a freelancer has to set aside for VAT and income tax.',
+    ],
+    skills: ['Swift', 'SwiftUI', 'GRDB', 'SQLite', 'MCP', 'Claude Code'],
+    dateType: 'single',
+    date: '2026-12-03',
+  },
+  {
+    id: 'whats-left',
+    title: "What's Left",
+    category: 'open-source',
+    tags: ['Web', 'AI'],
+    keywords: [
+      'open source',
+      'github',
+      'web',
+      'web app',
+      'ai',
+      'school',
+      'assignment',
+      'checklist',
+      'deadlines',
+      'student',
+      'gemini',
+      'claude',
+    ],
+    link: 'internal',
+    repo: 'https://github.com/GianniMS/whats-left',
+    screens: [
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+      { device: 'macbook', src: '/images/screens/coming-soon-desktop.webp' },
+    ],
+    story: {
+      challenge:
+        "You get an assignment brief of six pages, and somewhere in there are thirteen things you have to hand in and five dates you can't miss.",
+      approach:
+        'Next.js and React with Tailwind CSS, Zustand, Drizzle ORM on Postgres and the AI SDK, with Gemini or Claude doing the reading. Results are streamed, so rows show up while the model is still writing.',
+      result:
+        "Drop in the brief and get a checklist of requirements and deadlines, each with the sentence it came from. Add your draft and it tells you per requirement whether it's done, half done or missing, and what to do next. Open source under the MIT license.",
+    },
+    slug: 'whats-left',
+    description: [
+      "What's Left reads an assignment brief and turns it into a checklist of requirements and deadlines. Then you give it your draft and it tells you, per requirement, whether it's done, half done or missing, and what to do next.",
+    ],
+    skills: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Drizzle ORM', 'PostgreSQL', 'AI SDK'],
+    dateType: 'single',
+    date: '2026-12-03',
+  },
 ]

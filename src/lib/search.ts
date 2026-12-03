@@ -30,7 +30,7 @@ const entry = (title: string, kind: string, href: string, ...words: (string | un
 const ENTRIES: Entry[] = [
   entry('Home', 'Page', '/', 'start landing'),
   entry('CV', 'Page', '/cv', 'resume about me experience certificates skills involved with brands'),
-  entry('Work', 'Page', '/work', 'projects portfolio cases'),
+  entry('Work', 'Page', '/work', 'projects portfolio cases open source github'),
   ...(cv.cvPdfPath ? [entry('Download CV', 'PDF', cv.cvPdfPath, 'resume pdf')] : []),
   entry(cv.email, 'Mail', `mailto:${cv.email}`, 'contact email hire reach message'),
   entry('LinkedIn', 'Contact', cv.socials.linkedin, 'contact social'),

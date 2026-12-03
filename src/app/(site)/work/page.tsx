@@ -12,7 +12,7 @@ import type { PortfolioItem } from '@/types'
 export const metadata: Metadata = pageMetadata({
   title: 'Work',
   description:
-    'The work of Gianni Mendonça Semedo, full stack developer in Rotterdam: the projects he designed and built.',
+    'The work of Gianni Mendonça Semedo, full stack developer in Rotterdam: the projects he designed and built, and the open source he shares.',
   path: '/work',
 })
 

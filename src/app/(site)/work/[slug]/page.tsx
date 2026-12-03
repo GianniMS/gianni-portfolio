@@ -97,6 +97,19 @@ export default async function DetailPage({ params }: Props) {
             <h1 className="mt-3 text-4xl leading-[1.05] font-semibold tracking-tight text-balance md:mt-4 md:text-[3.25rem]">
               {title}
             </h1>
+            {item.repo && (
+              <a
+                href={item.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-4 inline-flex items-center gap-2 text-base md:mt-6 md:text-lg"
+              >
+                <span className="pulse-underline">View on GitHub</span>
+                <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
+              </a>
+            )}
           </GooReveal>
           {columns.map(({ heading, text, wide }) => (
             <GooReveal key={heading} play="load" className={wide ? 'md:col-span-3' : undefined}>

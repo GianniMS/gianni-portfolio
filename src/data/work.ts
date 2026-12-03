@@ -11,4 +11,7 @@ export const projectOrder: string[] = [
   'a3c7b4a9-48db-4f74-8672-d915e925da32', // Storax
   '65fa326b-9a05-4fbc-9b2c-eb9212dadb27', // TabCraft
   '4498f607-0571-4690-a942-12ea89e363a5', // FiDocs
+  'leo',
+  'summit',
+  'whats-left',
 ]
